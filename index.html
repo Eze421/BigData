@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafío Big Data</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="quiz-container">
+        <p class="eyebrow">Desafío</p>
+        <h1>BIG DATA</h1>
+        <p class="subtitulo">El poder detrás de los datos</p>
+
+        <section id="pantallaQuiz">
+            <div class="progress">
+                <span id="contadorPregunta">Pregunta 1 de 10</span>
+                <span id="contadorPuntos">Puntos: 0</span>
+            </div>
+
+            <h2 id="pregunta"></h2>
+            <div id="respuestas" class="respuestas"></div>
+
+            <button id="btnSiguiente">Siguiente</button>
+        </section>
+
+        <section id="pantallaFinal" class="oculto">
+            <h2>Resultado Final</h2>
+            <p id="puntajeFinal"></p>
+            <p id="correctasFinal"></p>
+            <p id="mensajeFinal" class="resultado"></p>
+            <button id="btnReiniciar">Volver a jugar</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
